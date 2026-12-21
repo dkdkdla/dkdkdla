@@ -17,7 +17,7 @@
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 **Database**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -32,7 +32,7 @@
 
 - **문제 인식**: 여러 아르바이트를 하며 급여를 수기로 기록하다 보니 정산 시점에 기록 불일치로 인한 다툼이 종종 발생
 - **해결 방향**: 근태와 급여를 한눈에 확인하고 관리할 수 있는 시스템 구축
-- **기술 스택**: JSP/Servlet(백엔드), Android(모바일 클라이언트), MySQL(DB)
+- **기술 스택**: JSP/Servlet(백엔드), Android(모바일 클라이언트), SQL Server(DB)
 - **담당 범위**: 기획, DB 설계, 백엔드, 앱 개발 전 과정 단독 진행
 - **진행 상태**: 개발 진행 중 (Ongoing)
 
