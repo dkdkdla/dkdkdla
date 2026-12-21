@@ -12,6 +12,7 @@
 ![JSP](https://img.shields.io/badge/JSP-007396?style=flat-square&logo=java&logoColor=white)
 ![Servlet](https://img.shields.io/badge/Servlet-007396?style=flat-square)
 ![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 **Mobile**
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
@@ -35,6 +36,13 @@
 - **기술 스택**: JSP/Servlet(백엔드), Android(모바일 클라이언트), SQL Server(DB)
 - **담당 범위**: 기획, DB 설계, 백엔드, 앱 개발 전 과정 단독 진행
 - **진행 상태**: 개발 진행 중 (Ongoing)
+
+### [SafeGG — 게임 디지털 자산 거래 중개 플랫폼](https://github.com/dkdkdla/SafeGG)
+> 게임 아이템 등 디지털 자산을 안전하게 거래할 수 있도록 만든 팀 프로젝트입니다.
+
+- **주요 기능**: 고정가 판매와 경매(보증금 동결/반환, 종료 임박 시 자동 연장), 포인트 정산, 거래 단계 관리, 신고와 분쟁 처리, AI 댓글 검수
+- **기술 스택**: ASP.NET Core 8 MVC, Entity Framework Core, SQL Server
+- **담당 범위**: 경매와 포인트 정산 백엔드, 전체 화면 디자인과 프론트엔드, AI API 연동
 
 ---
 
